@@ -3,12 +3,14 @@
 <div align="center">
   <h1>重返一中</h1>
   <p>阜阳一中竹园路校区　·　校园探索　·　简体中文　·　Windows 64 位</p>
-  <p><strong><a href="https://github.com/2023011182/ReturnToNo1/releases/latest/download/ReturnToNo1-Setup.exe">免费下载最新版</a></strong>　｜　<a href="https://2023011182.github.io/ReturnToNo1/">游戏下载页</a>　｜　<a href="https://github.com/2023011182/ReturnToNo1/releases/latest">版本说明</a>　｜　<a href="https://2023011182.github.io/ReturnToNo1/campus-poster.jpg">分享海报</a></p>
+  <p><strong><a href="https://github.com/2023011182/ReturnToNo1/releases/latest/download/ReturnToNo1-Setup.exe">免费下载最新版</a></strong>　｜　<a href="https://2023011182.github.io/ReturnToNo1/">游戏下载页</a>　｜　<a href="https://2023011182.github.io/ReturnToNo1/play/">横屏试玩</a>　｜　<a href="https://github.com/2023011182/ReturnToNo1/releases/latest">版本说明</a>　｜　<a href="https://2023011182.github.io/ReturnToNo1/campus-poster.jpg">分享海报</a></p>
 </div>
 
 从竹园路南门出发，骑车穿过中心广场，去二鉴塘边等一场日落。按 **Y** 翻开校园日历，选一个想回去的日子。
 
-**下载时请选择 [ReturnToNo1-Setup.exe](https://github.com/2023011182/ReturnToNo1/releases/latest/download/ReturnToNo1-Setup.exe)。** 无需登录 GitHub。仓库里的 Code 和版本页底部的 Source code 压缩包只含发布页文件。
+[打开网页试玩版](https://2023011182.github.io/ReturnToNo1/play/)，手机横屏即可探索校园外景和九处全景。首次进入需要联网，主菜单可以保存离线资源。剧情与室内互动请在 Windows 版体验。
+
+**下载电脑版时请选择 [ReturnToNo1-Setup.exe](https://github.com/2023011182/ReturnToNo1/releases/latest/download/ReturnToNo1-Setup.exe)。** 无需登录 GitHub。仓库里的 Code 和版本页底部的 Source code 压缩包包含发布页和网页试玩文件。
 
 ## 校园掠影
 

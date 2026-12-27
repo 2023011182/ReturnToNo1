@@ -1,0 +1,24 @@
+{
+  "name": "重返一中 · 竹园路校区",
+  "short_name": "重返一中",
+  "lang": "zh-CN",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "start_url": "./",
+  "scope": "./",
+  "theme_color": "#153932",
+  "background_color": "#153932",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "mark.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

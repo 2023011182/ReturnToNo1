@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#153932">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="重返一中">
+<link rel="manifest" href="./site.webmanifest">
+<link rel="icon" href="./mark.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="./icon.png">
+<link rel="stylesheet" href="./style.css">
+<title>重返一中 · 竹园路</title>
+</head>
+<body>
+<section id="rotate" role="status" aria-label="请横屏游玩" hidden>
+<div class="rotate-inner">
+<svg viewBox="0 0 100 100" aria-hidden="true"><g transform="rotate(-90 50 50)"><rect x="30" y="12" width="40" height="76" rx="7"/><path d="M45 19h10m-8 62h6"/></g><path d="M28 20Q50-1 76 19m-1-11 1 11-12 1M72 80Q50 101 24 81m1 11-1-11 12-1"/></svg>
+<h2>请横屏游玩</h2><p>将手机向左或向右旋转</p><small>如果画面没有转动，请关闭竖屏锁定。</small>
+</div></section>
+<main id="game">
+<canvas id="scene" aria-label="校园三维漫游"></canvas>
+<div id="panorama" hidden><div id="cube"></div></div>
+<div class="hud" id="hud" hidden>
+<div class="bar">
+<button id="where" title="选择地点"><svg viewBox="0 0 24 24"><path d="M12 22S4 14 4 9a8 8 0 1 1 16 0c0 5-8 13-8 13Z"/><circle cx="12" cy="9" r="2.8"/></svg><span id="place">竹园路南门</span><span class="arrow">⌄</span></button>
+<div class="right"><button id="notes" aria-label="写回忆"><svg viewBox="0 0 24 24"><path d="M14 4H4v16h16V10M18 2l4 4-11 11H7v-4Z"/></svg></button><button id="home" aria-label="返回主菜单"><svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div>
+</div>
+<div id="playcontrols">
+<div id="stick" aria-label="移动摇杆"><span></span></div>
+<div id="actions"><button id="run" aria-pressed="false">步行</button><button id="lens" title="前往附近的全景机位">全景</button></div>
+</div>
+<div id="photoctrl" hidden><button id="prev" aria-label="上一景">←</button><button id="exitpano">回到漫游</button><button id="next" aria-label="下一景">→</button></div>
+</div>
+</main>
+<section id="start">
+<div class="intro"><div class="stamp">阜阳一中　/　竹园路校区</div><h1>重返一中</h1><div class="subtitle">沿着那条上学的路，再走一次。</div></div>
+<div class="dock">
+<div class="group"><button id="begin">走进校园 <b>↗</b></button><button id="album">九处全景</button></div>
+<p id="status" role="status">户外漫游约 7.5 MB　·　全景按需下载</p>
+<button id="install">离线保存与安装帮助</button>
+</div>
+</section>
+<dialog id="panel"><div class="dialoghead"><h2 id="title">选择地点</h2><button id="close" aria-label="关闭">×</button></div>
+<div id="map" hidden><p>选一处落脚，沿路自由探索。</p><div id="pins"></div></div>
+<div id="journal" hidden><p id="jname"></p><textarea id="memo" maxlength="200" placeholder="那时候的你，坐在教室的第几排？"></textarea><p>每个地点可写 200 字。只保存在这台设备的当前浏览器里，清理网站数据后会消失。</p><button class="solid" id="save">保存到本机</button></div>
+<div id="help" hidden>
+<h3>在 iPhone 上</h3><p>将手机横过来，用 Safari 打开网址，轻点分享，选择「添加到主屏幕」，打开「作为网页 App 打开」。从新图标启动后，再点下面的按钮。</p>
+<h3>保存校园</h3><p>户外漫游可独立保存。完整缓存还包括九处全景，总计约 52 MB。请留在本页直到保存完成。系统释放空间后可能需要重新下载。</p>
+<button class="solid" id="cacheBase">保存户外漫游</button>
+<button class="solid" id="cacheAll">保存漫游和九处全景</button>
+<p id="cacheText" role="status"></p>
+<h3>游玩方式</h3><p>左手摇杆移动，右手拖动画面转向。点「步行」切换跑步。点左上角切换地点，笔形图标可写私人回忆。电脑可用 WASD 和鼠标拖动，Shift 奔跑。</p>
+<p>这是《重返一中》的轻量户外试玩版。全景取自较早的校园模型，个别细节与漫游场景有差异。教室为定点全景。</p>
+</div></dialog>
+<div id="toast" role="status" hidden></div>
+<script src="./views.js"></script><script src="./world.js"></script><script src="./app.js"></script>
+</body></html>

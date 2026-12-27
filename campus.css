@@ -266,3 +266,19 @@ figcaption{font-size:15px;gap:4px;flex-direction:column;align-items:flex-start}
 .look{display:none}.ticks{display:none}.scene-label{margin-right:auto}.titlelock{font-size:18vw}.foot>div{flex-wrap:wrap}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* The playable preview is kept under its own service-worker scope. */
+#download .play-mobile{display:none}
+#download .play-wide .icon{width:22px;height:22px}
+@media(max-width:680px),(pointer:coarse){
+ #download .play-mobile{display:flex;gap:8px}
+ #download .play-wide{display:none}
+ #download .play-mobile svg{width:21px;height:21px}
+ #download a[data-download]{color:#fff;background:transparent;box-shadow:none;min-height:44px;padding:0 2px;gap:7px;font-size:14px}
+ #download a[data-download] .i-download{display:none}
+ #download a[data-download] .i-win{width:17px;height:17px}
+}
+@media(max-width:369px){
+ #download a[data-download] .i-win{display:none}
+ #download .play-mobile{padding:0 12px}
+}
