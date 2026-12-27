@@ -191,12 +191,12 @@ all('[data-copy]').forEach(b=>on(b,'click',async()=>{
   if(b.closest('dialog'))feedback.textContent=tip
   else say(tip)
 }))
-// Direct download links work independently of the public release metadata service.
+// Direct download links work independently of the same-origin release summary.
 async function metadata(){
   const controller=new AbortController()
   const timer=setTimeout(()=>controller.abort(),6600)
   try{
-    const r=await fetch('https://api.github.com/repos/2023011182/ReturnToNo1/releases/latest',{credentials:'omit',referrerPolicy:'no-referrer',signal:controller.signal,cache:'no-cache'})
+    const r=await fetch('./release.json',{credentials:'omit',referrerPolicy:'no-referrer',signal:controller.signal,cache:'no-store'})
     if(!r.ok)return
     const info=await r.json()
     const asset=info.assets?.find(a=>a.name==='ReturnToNo1-Setup.exe'&&a.state==='uploaded')
